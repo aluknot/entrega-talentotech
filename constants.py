@@ -1,0 +1,7 @@
+TBL_PRODUCTOS = "productos"
+COL_ID = "id"
+COL_NOMBRE = "nombre"
+COL_DESCRIPCION = "descripcion"
+COL_CANTIDAD = "cantidad"
+COL_PRECIO = "precio"
+COL_CATEGORIA = "categoria"

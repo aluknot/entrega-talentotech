@@ -1,0 +1,11 @@
+# Entorno virtual
+.venv/
+
+# Caché de Python
+__pycache__/
+
+# Base de datos
+inventario.db
+
+# Historial del editor
+.history/
